@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kid": "aws-oidc-token",
+      "alg": "RS256",
+      "use": "sig",
+      "kty": "RSA",
+      "n": "wSJQxzFZSAUdhf5BRwTVu2TrMtce6Vw1guzsuxSZFQdbovNze1tvcWB0D_52aGiLQGVhrZgQF2WD1QD6TqpdqaYwL8qyzku-_fiZvIZGcocICK6iVG37Fdbqy0aUkrytEd7SxnwokPlMsigQAmrEytCDmSktZ04rj0WYYDvYGLTdWlXnP_g5BVvJh9y3d-C7WgC5Uu-ymu1YVJlW8Ks0HHlniQubOoIOruyI4ETlPpmJ6w1ghxjRoQXltu_1aPY9UvxJanYraAlqb46onlvR6aD_hNtlHR_R7CMtHXUud4WiIUuACvc57nh2-26O9_IfDZKP_rdZh8_0Osfh-QgYpw",
+      "e": "AQAB"
+    }
+  ]
+}
